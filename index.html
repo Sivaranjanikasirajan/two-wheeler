@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Profile - Two-Wheeler Service</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Customer Profile</h1>
+    </header>
+
+    <!-- Customer Profile Section -->
+    <section class="profile">
+        <h2>Customer Information</h2>
+        <div class="profile-info">
+            <img src="profile.jpg" alt="Profile Picture" class="profile-img">
+            <div>
+                <p><strong>Name:</strong> John Doe</p>
+                <p><strong>Email:</strong> johndoe@example.com</p>
+                <p><strong>Phone:</strong> +1234567890</p>
+                <p><strong>Address:</strong> 123 Main St, Cityville, Country</p>
+                <p><strong>Loyalty Points:</strong> 250 points</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vehicle Details Section -->
+    <section class="vehicle-details">
+        <h2>Vehicle Details</h2>
+        <div class="details">
+            <p><strong>Two-Wheeler Model:</strong> Yamaha R15 (2022)</p>
+            <p><strong>Vehicle Number:</strong> ABC 1234</p>
+            <p><strong>Odometer Reading:</strong> 1500 km</p>
+            <p><strong>Next Service Due:</strong> 2000 km (May 2025)</p>
+            <a href="#">View Service History</a>
+            <p><strong>Warranty Info:</strong> 1 year from purchase date</p>
+        </div>
+    </section>
+
+    <!-- Schedule Service Section -->
+    <section class="schedule-service">
+        <h2>Schedule a Service</h2>
+        <form>
+            <label for="service-package">Select Service Package:</label>
+            <select id="service-package">
+                <option value="basic">Basic Service</option>
+                <option value="standard">Standard Service</option>
+                <option value="premium">Premium Service</option>
+            </select>
+
+            <label for="custom-service">Select Custom Services:</label>
+            <input type="text" id="custom-service" placeholder="e.g., Oil Change, Tire Replacement">
+
+            <label for="appointment-date">Select Appointment Date:</label>
+            <input type="date" id="appointment-date">
+
+            <label for="preferred-center">Preferred Service Center:</label>
+            <select id="preferred-center">
+                <option value="center1">City Center</option>
+                <option value="center2">Suburban Center</option>
+            </select>
+
+            <button type="submit">Book Appointment</button>
+        </form>
+    </section>
+
+    <!-- Order History Section -->
+    <section class="order-history">
+        <h2>Order History & Invoices</h2>
+        <a href="#">View Service History</a>
+        <p><strong>Invoices:</strong></p>
+        <ul>
+            <li><a href="#">Invoice #001</a></li>
+            <li><a href="#">Invoice #002</a></li>
+        </ul>
+    </section>
+
+    <!-- Service Feedback Section -->
+    <section class="feedback">
+        <h2>Service Feedback</h2>
+        <form>
+            <label for="rating">Rate Your Last Service:</label>
+            <select id="rating">
+                <option value="1">1 - Poor</option>
+                <option value="2">2 - Fair</option>
+                <option value="3">3 - Good</option>
+                <option value="4">4 - Very Good</option>
+                <option value="5">5 - Excellent</option>
+            </select>
+
+            <label for="feedback">Leave Your Feedback:</label>
+            <textarea id="feedback" rows="4" placeholder="Write your feedback here..."></textarea>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2025 Two-Wheeler Service Management System</p>
+    </footer>
+
+</body>
+</html>
